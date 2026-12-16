@@ -1,0 +1,41 @@
+
+name: Create daily Reel
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 16 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  create-reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate Reel
+        run: python main.py
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: auto-reel-${{ github.run_number }}
+          path: output/
+          retention-days: 7
