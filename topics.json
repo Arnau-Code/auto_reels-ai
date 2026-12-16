@@ -1,0 +1,122 @@
+[
+  {
+    "title": "El cor del pop",
+    "hook": "El pop no és només una beguda amb bombolles.",
+    "slides": [
+      "Les bombolles del pop són diòxid de carboni.",
+      "Aquest gas es dissol dins del líquid.",
+      "Quan obres l'ampolla, baixa la pressió.",
+      "El gas surt en forma de bombolles.",
+      "Per això sents aquell xiulet en obrir-la."
+    ],
+    "cta": "Ja ho sabies? Segueix el compte per més curiositats."
+  },
+  {
+    "title": "Els taurons són antics",
+    "hook": "Els taurons són més antics que els arbres.",
+    "slides": [
+      "Els primers taurons van aparèixer fa més de 400 milions d'anys.",
+      "Els primers arbres coneguts van aparèixer més tard.",
+      "Això vol dir que els taurons ja nedaven pels oceans.",
+      "Molt abans que existissin molts paisatges que coneixem avui.",
+      "Són un dels grans supervivents de la història natural."
+    ],
+    "cta": "Quina altra curiositat vols descobrir?"
+  },
+  {
+    "title": "La llum del Sol",
+    "hook": "La llum del Sol no arriba instantàniament a la Terra.",
+    "slides": [
+      "La llum viatja a uns 300.000 quilòmetres per segon.",
+      "Però el Sol és a uns 150 milions de quilòmetres.",
+      "Per això la llum triga aproximadament 8 minuts i 20 segons.",
+      "Quan mires el Sol, el veus tal com era fa uns minuts.",
+      "És com mirar una imatge del passat."
+    ],
+    "cta": "Segueix-nos per més dades sorprenents."
+  },
+  {
+    "title": "Els pops tenen tres cors",
+    "hook": "Un pop té tres cors. Sí, tres!",
+    "slides": [
+      "Dos cors envien sang cap a les brànquies.",
+      "El tercer envia sang a la resta del cos.",
+      "La sang dels pops és blavosa.",
+      "Això passa perquè utilitza una proteïna amb coure per transportar oxigen.",
+      "La natura és increïble!"
+    ],
+    "cta": "T'ha sorprès? Comparteix-ho amb algú."
+  },
+  {
+    "title": "L'olor després de ploure",
+    "hook": "T'agrada l'olor de quan comença a ploure?",
+    "slides": [
+      "Aquesta olor té un nom: petricor.",
+      "Part de l'olor ve de substàncies del sòl.",
+      "Alguns bacteris produeixen una molècula anomenada geosmina.",
+      "Les gotes de pluja poden alliberar-la a l'aire.",
+      "Per això la notem especialment després de la sequera."
+    ],
+    "cta": "Vols més curiositats de ciència? Segueix-nos."
+  },
+  {
+    "title": "Els flamencs i el color",
+    "hook": "Els flamencs no neixen de color rosa.",
+    "slides": [
+      "Quan són petits, tenen plomes més aviat grisenques.",
+      "El color rosa prové dels pigments dels aliments.",
+      "Mengen algues i petits crustacis.",
+      "Aquests aliments contenen carotenoides.",
+      "El cos transforma aquests pigments i el color apareix a les plomes."
+    ],
+    "cta": "La pròxima curiositat, demà!"
+  },
+  {
+    "title": "La Torre Eiffel a l'estiu",
+    "hook": "La Torre Eiffel pot créixer una mica quan fa calor.",
+    "slides": [
+      "El metall s'expandeix quan augmenta la temperatura.",
+      "A l'estiu, la calor pot fer que l'estructura s'allargui.",
+      "El canvi pot arribar a ser d'uns centímetres.",
+      "A l'hivern, el metall es contreu una mica.",
+      "És un exemple d'expansió tèrmica."
+    ],
+    "cta": "Segueix-nos per descobrir més coses del món."
+  },
+  {
+    "title": "Els dies de Venus",
+    "hook": "A Venus, un dia dura més que un any.",
+    "slides": [
+      "Venus gira molt lentament sobre si mateix.",
+      "Una rotació completa dura uns 243 dies terrestres.",
+      "Però triga uns 225 dies a fer la volta al Sol.",
+      "Així, el seu dia sideral és més llarg que el seu any.",
+      "Un planeta realment estrany!"
+    ],
+    "cta": "T'ha agradat? Guarda aquest vídeo."
+  },
+  {
+    "title": "Els arbres es comuniquen?",
+    "hook": "Els arbres poden intercanviar substàncies sota terra.",
+    "slides": [
+      "Les arrels conviuen amb fongs del sòl.",
+      "Aquesta relació s'anomena micorriza.",
+      "Els fongs ajuden les plantes a obtenir nutrients i aigua.",
+      "A canvi, reben sucres de la planta.",
+      "És una xarxa ecològica fascinant, però no és una conversa com la humana."
+    ],
+    "cta": "Segueix-nos per més ciència explicada fàcil."
+  },
+  {
+    "title": "Els astronautes i l'alçada",
+    "hook": "Els astronautes poden ser una mica més alts a l'espai.",
+    "slides": [
+      "A la Terra, la gravetat comprimeix lleugerament la columna.",
+      "En microgravetat, aquesta compressió disminueix.",
+      "Els discs entre les vèrtebres poden expandir-se una mica.",
+      "Per això alguns astronautes guanyen temporalment una mica d'alçada.",
+      "Quan tornen a la Terra, normalment recuperen la seva alçada habitual."
+    ],
+    "cta": "Vols més curiositats de l'espai?"
+  }
+]
